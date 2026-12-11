@@ -10,3 +10,4 @@ disablePDAF=0
 enableNCSService=TRUE
 overrideGPURotationUsecase=1
 enableDualIFE=FALSE
+maxNonHfrFps=60
